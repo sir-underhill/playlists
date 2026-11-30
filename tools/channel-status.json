@@ -46,8 +46,8 @@
   {
    "name": "The Lot Radio \u2014 Brooklyn (audio + studio cam HLS)",
    "url": "https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8",
-   "status": "ALIVE",
-   "detail": "segment 4096B"
+   "status": "DEAD",
+   "detail": "The read operation timed out"
   },
   {
    "name": "Red Bull TV (outdoor/adventure films \u2014 ad-free)",
