@@ -4,8 +4,8 @@
   {
    "name": "XITE Just Chill (lofi/chill music videos)",
    "url": "https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8",
-   "status": "ALIVE",
-   "detail": "segment 4096B"
+   "status": "DEAD",
+   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "name": "Stingray Cozy Cafe (acoustic + cafe ambiance)",
@@ -47,7 +47,7 @@
    "name": "The Lot Radio \u2014 Brooklyn (audio + studio cam HLS)",
    "url": "https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8",
    "status": "DEAD",
-   "detail": "The read operation timed out"
+   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "name": "Red Bull TV (outdoor/adventure films \u2014 ad-free)",
@@ -58,8 +58,8 @@
   {
    "name": "Love Nature (nature docs \u2014 occasional ad breaks)",
    "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-   "status": "ALIVE",
-   "detail": "segment 4096B"
+   "status": "DEAD",
+   "detail": "HTTP Error 404: Not Found"
   },
   {
    "name": "WeatherNation (weather \u2014 occasional ad breaks)",
@@ -280,14 +280,14 @@
   {
    "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"USBD3300004RH\",XITE Hits",
    "url": "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8",
-   "status": "ALIVE",
-   "detail": "segment 4096B"
+   "status": "DEAD",
+   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"USBB2300004KV\",XITE Rock x Metal",
    "url": "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8",
-   "status": "ALIVE",
-   "detail": "segment 4096B"
+   "status": "DEAD",
+   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "name": "California Music Channel",
