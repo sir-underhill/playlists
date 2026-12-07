@@ -300,6 +300,126 @@
    "url": "https://rpn.bozztv.com/ebstv/ebstv/index.m3u8",
    "status": "ALIVE",
    "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"64305451fc3be5947773c339-62fbf197c67d52bddf74cc87\",Movie Music by Stingray",
+   "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"USBD35000180U\",Stingray Classic Rock",
+   "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "Stingray Everything '80s",
+   "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "MTV Biggest Pop",
+   "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"US3900009ZV\",Yo! MTV",
+   "url": "https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "CMC-USA Country Music Channel",
+   "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "Deluxe Music",
+   "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Ambient\" tvg-id=\"USAK3508705A\",Stingray Naturescape",
+   "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "Stingray The Spa",
+   "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Ambient\" tvg-id=\"INBA4900007JX\",INWILD",
+   "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Ambient\" tvg-id=\"ITBC4700003GR\",Love The Planet",
+   "url": "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Ambient\" tvg-id=\"US50000551O\",AccuWeather NOW",
+   "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Ambient\" tvg-id=\"CABC23000223U\",The Weather Network",
+   "url": "https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Documentary\" tvg-id=\"USAJ3504701A\",Documentary+",
+   "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Documentary\" tvg-id=\"GB3200006AZ\",Autentic Travel",
+   "url": "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Documentary\" tvg-id=\"US1300005MK\",PBS Travel",
+   "url": "https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "BBC Earth US",
+   "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Anime\" tvg-id=\"US15000032I\",Anime x HIDIVE",
+   "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "#EXTINF:-1 group-title=\"Anime\" tvg-id=\"US2000018YI\",Crunchyroll",
+   "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
+  },
+  {
+   "name": "Pluto TV Anime",
+   "url": "https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
   }
  ]
 }
