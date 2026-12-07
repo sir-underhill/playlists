@@ -2,12 +2,6 @@
  "playlist": "tv-only.m3u",
  "probed": [
   {
-   "name": "XITE Just Chill (lofi/chill music videos)",
-   "url": "https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8",
-   "status": "DEAD",
-   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
    "name": "Stingray Cozy Cafe (acoustic + cafe ambiance)",
    "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
    "status": "ALIVE",
@@ -45,9 +39,9 @@
   },
   {
    "name": "The Lot Radio \u2014 Brooklyn (audio + studio cam HLS)",
-   "url": "https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8",
-   "status": "DEAD",
-   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
+   "url": "https://live-test.thelotradio.com/live/index.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
   },
   {
    "name": "Red Bull TV (outdoor/adventure films \u2014 ad-free)",
@@ -57,9 +51,9 @@
   },
   {
    "name": "Love Nature (nature docs \u2014 occasional ad breaks)",
-   "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-   "status": "DEAD",
-   "detail": "HTTP Error 404: Not Found"
+   "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+   "status": "ALIVE",
+   "detail": "segment 4096B"
   },
   {
    "name": "WeatherNation (weather \u2014 occasional ad breaks)",
@@ -276,18 +270,6 @@
    "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8",
    "status": "ALIVE",
    "detail": "segment 4096B"
-  },
-  {
-   "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"USBD3300004RH\",XITE Hits",
-   "url": "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8",
-   "status": "DEAD",
-   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "name": "#EXTINF:-1 group-title=\"Music-TV\" tvg-id=\"USBB2300004KV\",XITE Rock x Metal",
-   "url": "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8",
-   "status": "DEAD",
-   "detail": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "name": "California Music Channel",
